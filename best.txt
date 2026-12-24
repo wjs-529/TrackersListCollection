@@ -22,6 +22,8 @@ http://tracker.mywaifu.best:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
+http://www.all4nothin.net:80/announce.php
+
 http://www.wareztorrent.com:80/announce
 
 https://1.tracker.eu.org:443/announce
@@ -41,6 +43,8 @@ https://tracker.aburaya.live:443/announce
 https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
+
+https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
 
@@ -127,6 +131,8 @@ udp://tracker.edkj.club:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.fastpeer.top:6969/announce
+
+udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
